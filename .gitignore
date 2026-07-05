@@ -1,0 +1,9 @@
+# 密钥文件——绝对不能上传到GitHub（谁拿到都能刷你的余额）
+deepseek_key.txt
+.env
+# 运行产物——体积大且每个人跑出来不一样，不进版本库
+data/
+results/
+# Python缓存
+__pycache__/
+*.pyc
